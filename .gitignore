@@ -6,3 +6,5 @@
 ballblastUML.ucls
 ballblastUML.png
 ballblast.jar
+.gradle/
+build/
